@@ -2,19 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://t45k.github.io/blog/</loc>
+    <lastmod>2026-11-16T00:44:12+09:00</lastmod>
+  </url><url>
+    <loc>https://t45k.github.io/blog/kotlin_fest_2026/</loc>
+    <lastmod>2026-11-16T00:44:12+09:00</lastmod>
+  </url><url>
+    <loc>https://t45k.github.io/</loc>
+    <lastmod>2026-11-16T00:44:12+09:00</lastmod>
+  </url><url>
+    <loc>https://t45k.github.io/tags/</loc>
+    <lastmod>2026-11-16T00:44:12+09:00</lastmod>
+  </url><url>
+    <loc>https://t45k.github.io/tags/%E6%8A%80%E8%A1%93/</loc>
+    <lastmod>2026-11-16T00:44:12+09:00</lastmod>
+  </url><url>
     <loc>https://t45k.github.io/blog/engineering_management_for_the_rest_of_us/</loc>
     <lastmod>2026-06-21T23:16:12+09:00</lastmod>
   </url><url>
-    <loc>https://t45k.github.io/blog/</loc>
-    <lastmod>2026-06-21T23:16:12+09:00</lastmod>
-  </url><url>
-    <loc>https://t45k.github.io/</loc>
-    <lastmod>2026-06-21T23:16:12+09:00</lastmod>
-  </url><url>
     <loc>https://t45k.github.io/blog/gtg/</loc>
-    <lastmod>2026-05-06T16:50:46+09:00</lastmod>
-  </url><url>
-    <loc>https://t45k.github.io/tags/</loc>
     <lastmod>2026-05-06T16:50:46+09:00</lastmod>
   </url><url>
     <loc>https://t45k.github.io/tags/%E8%AA%AD%E6%9B%B8/</loc>
@@ -42,9 +48,6 @@
     <lastmod>2025-11-09T21:59:43+09:00</lastmod>
   </url><url>
     <loc>https://t45k.github.io/blog/kotlin_fest_2025/</loc>
-    <lastmod>2025-11-02T20:28:45+09:00</lastmod>
-  </url><url>
-    <loc>https://t45k.github.io/tags/%E6%8A%80%E8%A1%93/</loc>
     <lastmod>2025-11-02T20:28:45+09:00</lastmod>
   </url><url>
     <loc>https://t45k.github.io/tags/%E3%82%AB%E3%83%B3%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/</loc>
