@@ -118,7 +118,7 @@ Editorialではa，b，cの順番を考慮せずにやる方法を紹介して�
 
   
   
-  <link rel="stylesheet" href="https://t45k.github.io/css/coder.min.5e94c1acf7aa2066035cf2764ae3e4fe39db101d68b870f919966100d51fb861.css" integrity="sha256-XpTBrPeqIGYDXPJ2SuPk/jnbEB1ouHD5GZZhANUfuGE=" crossorigin="anonymous" media="screen" />
+  <link rel="stylesheet" href="https://t45k.github.io/css/coder.min.9bc3124b5530ec37b0ed0edd6514ae6a261a24d11d0f247c6c404bf919b45a7b.css" integrity="sha256-m8MSS1Uw7Dew7Q7dZRSuaiYaJNEdDyR8bEBL&#43;Rm0Wns=" crossorigin="anonymous" media="screen" />
 
 
 
@@ -128,7 +128,7 @@ Editorialではa，b，cの順番を考慮せずにやる方法を紹介して�
   
     
     
-    <link rel="stylesheet" href="https://t45k.github.io/css/coder-dark.min.ad48f476275974885bdc03d5251e3cdbe1678c54a63ff772376b0ed2adc468dd.css" integrity="sha256-rUj0didZdIhb3APVJR482&#43;FnjFSmP/dyN2sO0q3EaN0=" crossorigin="anonymous" media="screen" />
+    <link rel="stylesheet" href="https://t45k.github.io/css/coder-dark.min.18009bfd4d743e18b114540e52f4779776386464bc365c00d3717af96f8936b2.css" integrity="sha256-GACb/U10PhixFFQOUvR3l3Y4ZGS8NlwA03F6&#43;W&#43;JNrI=" crossorigin="anonymous" media="screen" />
   
 
 
@@ -193,21 +193,38 @@ Editorialではa，b，cの順番を考慮せずにやる方法を紹介して�
       </label>
       <ul class="navigation-list">
         
+        
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/about">about</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/about">
+                about
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/blog_index">blog</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/blog_index">
+                blog
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/kyopuro_index">kyopuro</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/kyopuro_index">
+                kyopuro
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/product">product</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/product">
+                product
+	            </a>
             </li>
           
         
@@ -281,22 +298,22 @@ Editorialではa，b，cの順番を考慮せずにやる方法を紹介して�
 以降，(aの先頭) ≦ (bの先頭) ≦ (cの先頭)の場合を考える．<br>
 まず，a中のどの箇所がbと被っているかを全探索して，配列か何かに記録する(O(n^2))．これをaとc，bとcに対してもやる．
 コードだとこんな感じ．</p>
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="font-weight:bold">private</span> <span style="font-weight:bold">static</span> <span style="">boolean</span>[] init(<span style="font-weight:bold">final</span> <span style="">int</span> length, <span style="font-weight:bold">final</span> String a, <span style="font-weight:bold">final</span> String b) {<span style="font-style:italic">// 配列の初期化</span>
-</span></span><span style="display:flex;"><span>    <span style="font-weight:bold">final</span> <span style="">boolean</span>[] array = <span style="font-weight:bold">new</span> <span style="">boolean</span>[length]; <span style="font-style:italic">// lengthは十分大きい値</span>
-</span></span><span style="display:flex;"><span>    Arrays.fill(array, <span style="font-weight:bold">true</span>);
-</span></span><span style="display:flex;"><span>    <span style="font-weight:bold">for</span> (<span style="">int</span> i = 0; i &lt; a.length(); i++) {
-</span></span><span style="display:flex;"><span>        <span style="font-weight:bold">for</span> (<span style="">int</span> j = 0; j &lt; b.length() &amp;&amp; i + j &lt; a.length(); j++) {
-</span></span><span style="display:flex;"><span>            <span style="font-style:italic">// 文字列aの位置i以降がbと被っているかの確認</span>
-</span></span><span style="display:flex;"><span>            <span style="font-weight:bold">if</span> (!match(a.charAt(i + j), b.charAt(j))) { 
-</span></span><span style="display:flex;"><span>                array[i] = <span style="font-weight:bold">false</span>;
-</span></span><span style="display:flex;"><span>                <span style="font-weight:bold">break</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">private</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span><span style="color:#f92672">[]</span> <span style="color:#a6e22e">init</span>(<span style="color:#66d9ef">final</span> <span style="color:#66d9ef">int</span> length, <span style="color:#66d9ef">final</span> String a, <span style="color:#66d9ef">final</span> String b) {<span style="color:#75715e">// 配列の初期化</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">final</span> <span style="color:#66d9ef">boolean</span><span style="color:#f92672">[]</span> array <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> <span style="color:#66d9ef">boolean</span><span style="color:#f92672">[</span>length<span style="color:#f92672">]</span>; <span style="color:#75715e">// lengthは十分大きい値</span>
+</span></span><span style="display:flex;"><span>    Arrays.<span style="color:#a6e22e">fill</span>(array, <span style="color:#66d9ef">true</span>);
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> i <span style="color:#f92672">=</span> 0; i <span style="color:#f92672">&lt;</span> a.<span style="color:#a6e22e">length</span>(); i<span style="color:#f92672">++</span>) {
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">int</span> j <span style="color:#f92672">=</span> 0; j <span style="color:#f92672">&lt;</span> b.<span style="color:#a6e22e">length</span>() <span style="color:#f92672">&amp;&amp;</span> i <span style="color:#f92672">+</span> j <span style="color:#f92672">&lt;</span> a.<span style="color:#a6e22e">length</span>(); j<span style="color:#f92672">++</span>) {
+</span></span><span style="display:flex;"><span>            <span style="color:#75715e">// 文字列aの位置i以降がbと被っているかの確認</span>
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">if</span> (<span style="color:#f92672">!</span>match(a.<span style="color:#a6e22e">charAt</span>(i <span style="color:#f92672">+</span> j), b.<span style="color:#a6e22e">charAt</span>(j))) { 
+</span></span><span style="display:flex;"><span>                array<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span> <span style="color:#f92672">=</span> <span style="color:#66d9ef">false</span>;
+</span></span><span style="display:flex;"><span>                <span style="color:#66d9ef">break</span>;
 </span></span><span style="display:flex;"><span>            }
 </span></span><span style="display:flex;"><span>        }
 </span></span><span style="display:flex;"><span>    }
-</span></span><span style="display:flex;"><span>    <span style="font-weight:bold">return</span> array;
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> array;
 </span></span><span style="display:flex;"><span>}
-</span></span><span style="display:flex;"><span><span style="font-weight:bold">private</span> <span style="font-weight:bold">static</span> <span style="">boolean</span> match(<span style="font-weight:bold">final</span> <span style="">char</span> a, <span style="font-weight:bold">final</span> <span style="">char</span> b) {
-</span></span><span style="display:flex;"><span>    <span style="font-weight:bold">return</span> a == <span style="font-style:italic">&#39;?&#39;</span> || b == <span style="font-style:italic">&#39;?&#39;</span> || a == b;
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">private</span> <span style="color:#66d9ef">static</span> <span style="color:#66d9ef">boolean</span> <span style="color:#a6e22e">match</span>(<span style="color:#66d9ef">final</span> <span style="color:#66d9ef">char</span> a, <span style="color:#66d9ef">final</span> <span style="color:#66d9ef">char</span> b) {
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> a <span style="color:#f92672">==</span> <span style="color:#e6db74">&#39;?&#39;</span> <span style="color:#f92672">||</span> b <span style="color:#f92672">==</span> <span style="color:#e6db74">&#39;?&#39;</span> <span style="color:#f92672">||</span> a <span style="color:#f92672">==</span> b;
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>それぞれの結果をab，ac，bcとする．<br>
 これらの配列の</p>

@@ -138,7 +138,7 @@ OOP DOP 安全性 高い 低い 柔軟性 低い 高い 汎用性 低い 高い 
 
   
   
-  <link rel="stylesheet" href="https://t45k.github.io/css/coder.min.5e94c1acf7aa2066035cf2764ae3e4fe39db101d68b870f919966100d51fb861.css" integrity="sha256-XpTBrPeqIGYDXPJ2SuPk/jnbEB1ouHD5GZZhANUfuGE=" crossorigin="anonymous" media="screen" />
+  <link rel="stylesheet" href="https://t45k.github.io/css/coder.min.9bc3124b5530ec37b0ed0edd6514ae6a261a24d11d0f247c6c404bf919b45a7b.css" integrity="sha256-m8MSS1Uw7Dew7Q7dZRSuaiYaJNEdDyR8bEBL&#43;Rm0Wns=" crossorigin="anonymous" media="screen" />
 
 
 
@@ -148,7 +148,7 @@ OOP DOP 安全性 高い 低い 柔軟性 低い 高い 汎用性 低い 高い 
   
     
     
-    <link rel="stylesheet" href="https://t45k.github.io/css/coder-dark.min.ad48f476275974885bdc03d5251e3cdbe1678c54a63ff772376b0ed2adc468dd.css" integrity="sha256-rUj0didZdIhb3APVJR482&#43;FnjFSmP/dyN2sO0q3EaN0=" crossorigin="anonymous" media="screen" />
+    <link rel="stylesheet" href="https://t45k.github.io/css/coder-dark.min.18009bfd4d743e18b114540e52f4779776386464bc365c00d3717af96f8936b2.css" integrity="sha256-GACb/U10PhixFFQOUvR3l3Y4ZGS8NlwA03F6&#43;W&#43;JNrI=" crossorigin="anonymous" media="screen" />
   
 
 
@@ -213,21 +213,38 @@ OOP DOP 安全性 高い 低い 柔軟性 低い 高い 汎用性 低い 高い 
       </label>
       <ul class="navigation-list">
         
+        
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/about">about</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/about">
+                about
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/blog_index">blog</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/blog_index">
+                blog
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/kyopuro_index">kyopuro</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/kyopuro_index">
+                kyopuro
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/product">product</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/product">
+                product
+	            </a>
             </li>
           
         
@@ -287,13 +304,13 @@ OOP DOP 安全性 高い 低い 柔軟性 低い 高い 汎用性 低い 高い 
 が、内容としてはかなりがっかりした。</p>
 <p>本書では、データを表現するためにクラスではなくマップを使うことを前提において話が進んでいく。
 つまり</p>
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-kotlin" data-lang="kotlin"><span style="display:flex;"><span><span style="font-weight:bold">data</span> <span style="font-weight:bold">class</span> <span style="font-weight:bold">Hoge</span>(fuga: Int, piyo: String)
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-kotlin" data-lang="kotlin"><span style="display:flex;"><span><span style="color:#66d9ef">data</span> <span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Hoge</span>(fuga: Int, piyo: String)
 </span></span><span style="display:flex;"><span>
-</span></span><span style="display:flex;"><span><span style="font-weight:bold">val</span> hoge = Hoge(0, <span style="font-style:italic">&#34;&#34;</span>)
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">val</span> hoge = Hoge(<span style="color:#ae81ff">0</span>, <span style="color:#e6db74">&#34;&#34;</span>)
 </span></span></code></pre></div><p>を</p>
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-kotlin" data-lang="kotlin"><span style="display:flex;"><span><span style="font-weight:bold">val</span> hoge = mapOf(
-</span></span><span style="display:flex;"><span>    <span style="font-style:italic">&#34;fuga&#34;</span> to 0,
-</span></span><span style="display:flex;"><span>    <span style="font-style:italic">&#34;piyo&#34;</span> to <span style="font-style:italic">&#34;&#34;</span>,
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-kotlin" data-lang="kotlin"><span style="display:flex;"><span><span style="color:#66d9ef">val</span> hoge = mapOf(
+</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#34;fuga&#34;</span> to <span style="color:#ae81ff">0</span>,
+</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#34;piyo&#34;</span> to <span style="color:#e6db74">&#34;&#34;</span>,
 </span></span><span style="display:flex;"><span>)
 </span></span></code></pre></div><p>で書こうという内容だった。
 この方法は確かに柔軟になるかもしれないが、静的型付けによる安全性を完全に無視しており、かなりがっかりした。</p>

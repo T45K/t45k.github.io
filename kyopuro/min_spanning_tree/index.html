@@ -92,7 +92,7 @@ ABC065-Dがこの問題に該当します．
 
   
   
-  <link rel="stylesheet" href="https://t45k.github.io/css/coder.min.5e94c1acf7aa2066035cf2764ae3e4fe39db101d68b870f919966100d51fb861.css" integrity="sha256-XpTBrPeqIGYDXPJ2SuPk/jnbEB1ouHD5GZZhANUfuGE=" crossorigin="anonymous" media="screen" />
+  <link rel="stylesheet" href="https://t45k.github.io/css/coder.min.9bc3124b5530ec37b0ed0edd6514ae6a261a24d11d0f247c6c404bf919b45a7b.css" integrity="sha256-m8MSS1Uw7Dew7Q7dZRSuaiYaJNEdDyR8bEBL&#43;Rm0Wns=" crossorigin="anonymous" media="screen" />
 
 
 
@@ -102,7 +102,7 @@ ABC065-Dがこの問題に該当します．
   
     
     
-    <link rel="stylesheet" href="https://t45k.github.io/css/coder-dark.min.ad48f476275974885bdc03d5251e3cdbe1678c54a63ff772376b0ed2adc468dd.css" integrity="sha256-rUj0didZdIhb3APVJR482&#43;FnjFSmP/dyN2sO0q3EaN0=" crossorigin="anonymous" media="screen" />
+    <link rel="stylesheet" href="https://t45k.github.io/css/coder-dark.min.18009bfd4d743e18b114540e52f4779776386464bc365c00d3717af96f8936b2.css" integrity="sha256-GACb/U10PhixFFQOUvR3l3Y4ZGS8NlwA03F6&#43;W&#43;JNrI=" crossorigin="anonymous" media="screen" />
   
 
 
@@ -167,21 +167,38 @@ ABC065-Dがこの問題に該当します．
       </label>
       <ul class="navigation-list">
         
+        
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/about">about</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/about">
+                about
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/blog_index">blog</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/blog_index">
+                blog
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/kyopuro_index">kyopuro</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/kyopuro_index">
+                kyopuro
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/product">product</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/product">
+                product
+	            </a>
             </li>
           
         
@@ -226,14 +243,14 @@ ABC065-Dがこの問題に該当します．
 今回はクラスカル法を紹介します．<br>
 クラスカル法は至って単純で，各辺をコスト順にソートし，その辺が繋ぐノードが連結でなければその辺を採用，そうでなければ不採用としMSTを作ります．
 ノード同士が連結であるかどうかは，Union-Find Treeを用いて確認します．</p>
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="font-style:italic">// edges は Edge(int label1, int label2, long cost) のリスト</span>
-</span></span><span style="display:flex;"><span>edges.sort(Comparator.comparingLong(o -&gt; o.cost));
-</span></span><span style="display:flex;"><span><span style="font-weight:bold">final</span> UnionFindTree unionFindTree = <span style="font-weight:bold">new</span> UnionFindTree(n); <span style="font-style:italic">// 要素数nのUnion-Find Treeを構築</span>
-</span></span><span style="display:flex;"><span><span style="">long</span> sum = 0;
-</span></span><span style="display:flex;"><span><span style="font-weight:bold">for</span> (<span style="font-weight:bold">final</span> Edge edge : edges) {
-</span></span><span style="display:flex;"><span>    <span style="font-weight:bold">if</span> (!unionFindTree.isSame(edge.label1, edge.label2)) {
-</span></span><span style="display:flex;"><span>        unionFindTree.unit(edge.label1, edge.label2);
-</span></span><span style="display:flex;"><span>        sum += edge.cost;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#75715e">// edges は Edge(int label1, int label2, long cost) のリスト</span>
+</span></span><span style="display:flex;"><span>edges.<span style="color:#a6e22e">sort</span>(Comparator.<span style="color:#a6e22e">comparingLong</span>(o <span style="color:#f92672">-&gt;</span> o.<span style="color:#a6e22e">cost</span>));
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">final</span> UnionFindTree unionFindTree <span style="color:#f92672">=</span> <span style="color:#66d9ef">new</span> UnionFindTree(n); <span style="color:#75715e">// 要素数nのUnion-Find Treeを構築</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">long</span> sum <span style="color:#f92672">=</span> 0;
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">for</span> (<span style="color:#66d9ef">final</span> Edge edge : edges) {
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span> (<span style="color:#f92672">!</span>unionFindTree.<span style="color:#a6e22e">isSame</span>(edge.<span style="color:#a6e22e">label1</span>, edge.<span style="color:#a6e22e">label2</span>)) {
+</span></span><span style="display:flex;"><span>        unionFindTree.<span style="color:#a6e22e">unit</span>(edge.<span style="color:#a6e22e">label1</span>, edge.<span style="color:#a6e22e">label2</span>);
+</span></span><span style="display:flex;"><span>        sum <span style="color:#f92672">+=</span> edge.<span style="color:#a6e22e">cost</span>;
 </span></span><span style="display:flex;"><span>    }
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>辺のソートに一番計算量を食われます．</p>

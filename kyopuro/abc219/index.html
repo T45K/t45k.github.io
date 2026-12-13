@@ -90,7 +90,7 @@ final String s1 = scanner.next(); final String s2 = scanner.next(); final String
 
   
   
-  <link rel="stylesheet" href="https://t45k.github.io/css/coder.min.5e94c1acf7aa2066035cf2764ae3e4fe39db101d68b870f919966100d51fb861.css" integrity="sha256-XpTBrPeqIGYDXPJ2SuPk/jnbEB1ouHD5GZZhANUfuGE=" crossorigin="anonymous" media="screen" />
+  <link rel="stylesheet" href="https://t45k.github.io/css/coder.min.9bc3124b5530ec37b0ed0edd6514ae6a261a24d11d0f247c6c404bf919b45a7b.css" integrity="sha256-m8MSS1Uw7Dew7Q7dZRSuaiYaJNEdDyR8bEBL&#43;Rm0Wns=" crossorigin="anonymous" media="screen" />
 
 
 
@@ -100,7 +100,7 @@ final String s1 = scanner.next(); final String s2 = scanner.next(); final String
   
     
     
-    <link rel="stylesheet" href="https://t45k.github.io/css/coder-dark.min.ad48f476275974885bdc03d5251e3cdbe1678c54a63ff772376b0ed2adc468dd.css" integrity="sha256-rUj0didZdIhb3APVJR482&#43;FnjFSmP/dyN2sO0q3EaN0=" crossorigin="anonymous" media="screen" />
+    <link rel="stylesheet" href="https://t45k.github.io/css/coder-dark.min.18009bfd4d743e18b114540e52f4779776386464bc365c00d3717af96f8936b2.css" integrity="sha256-GACb/U10PhixFFQOUvR3l3Y4ZGS8NlwA03F6&#43;W&#43;JNrI=" crossorigin="anonymous" media="screen" />
   
 
 
@@ -165,21 +165,38 @@ final String s1 = scanner.next(); final String s2 = scanner.next(); final String
       </label>
       <ul class="navigation-list">
         
+        
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/about">about</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/about">
+                about
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/blog_index">blog</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/blog_index">
+                blog
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/kyopuro_index">kyopuro</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/kyopuro_index">
+                kyopuro
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/product">product</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/product">
+                product
+	            </a>
             </li>
           
         
@@ -221,16 +238,16 @@ final String s1 = scanner.next(); final String s2 = scanner.next(); final String
 </h2>
 <p>これもやるだけ．
 S1~S3 を配列に入れて，T の各数字を int 型に変換してからそれぞれの S に map して一つの文字列に結合すると気持ち良く書ける．</p>
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="font-weight:bold">final</span> String s1 = scanner.next();
-</span></span><span style="display:flex;"><span><span style="font-weight:bold">final</span> String s2 = scanner.next();
-</span></span><span style="display:flex;"><span><span style="font-weight:bold">final</span> String s3 = scanner.next();
-</span></span><span style="display:flex;"><span><span style="font-weight:bold">final</span> String[] s = {s1, s2, s3};
-</span></span><span style="display:flex;"><span><span style="font-weight:bold">final</span> String t = scanner.next();
-</span></span><span style="display:flex;"><span><span style="font-weight:bold">final</span> String answer = IntStream.range(0, t.length())
-</span></span><span style="display:flex;"><span>    .map(i -&gt; t.charAt(i) - <span style="font-style:italic">&#39;1&#39;</span>)
-</span></span><span style="display:flex;"><span>    .mapToObj(i -&gt; s[i])
-</span></span><span style="display:flex;"><span>    .collect(Collectors.joining());
-</span></span><span style="display:flex;"><span>System.out.println(answer);
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#66d9ef">final</span> String s1 <span style="color:#f92672">=</span> scanner.<span style="color:#a6e22e">next</span>();
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">final</span> String s2 <span style="color:#f92672">=</span> scanner.<span style="color:#a6e22e">next</span>();
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">final</span> String s3 <span style="color:#f92672">=</span> scanner.<span style="color:#a6e22e">next</span>();
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">final</span> String<span style="color:#f92672">[]</span> s <span style="color:#f92672">=</span> {s1, s2, s3};
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">final</span> String t <span style="color:#f92672">=</span> scanner.<span style="color:#a6e22e">next</span>();
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">final</span> String answer <span style="color:#f92672">=</span> IntStream.<span style="color:#a6e22e">range</span>(0, t.<span style="color:#a6e22e">length</span>())
+</span></span><span style="display:flex;"><span>    .<span style="color:#a6e22e">map</span>(i <span style="color:#f92672">-&gt;</span> t.<span style="color:#a6e22e">charAt</span>(i) <span style="color:#f92672">-</span> <span style="color:#e6db74">&#39;1&#39;</span>)
+</span></span><span style="display:flex;"><span>    .<span style="color:#a6e22e">mapToObj</span>(i <span style="color:#f92672">-&gt;</span> s<span style="color:#f92672">[</span>i<span style="color:#f92672">]</span>)
+</span></span><span style="display:flex;"><span>    .<span style="color:#a6e22e">collect</span>(Collectors.<span style="color:#a6e22e">joining</span>());
+</span></span><span style="display:flex;"><span>System.<span style="color:#a6e22e">out</span>.<span style="color:#a6e22e">println</span>(answer);
 </span></span></code></pre></div><h2 id="c---neo-lexicographic-ordering">
   C - Neo-lexicographic Ordering
   <a class="heading-link" href="#c---neo-lexicographic-ordering">

@@ -130,7 +130,7 @@ E - Packing Under Range Regulations 見出しへのリンク 解説AC．">
 
   
   
-  <link rel="stylesheet" href="https://t45k.github.io/css/coder.min.5e94c1acf7aa2066035cf2764ae3e4fe39db101d68b870f919966100d51fb861.css" integrity="sha256-XpTBrPeqIGYDXPJ2SuPk/jnbEB1ouHD5GZZhANUfuGE=" crossorigin="anonymous" media="screen" />
+  <link rel="stylesheet" href="https://t45k.github.io/css/coder.min.9bc3124b5530ec37b0ed0edd6514ae6a261a24d11d0f247c6c404bf919b45a7b.css" integrity="sha256-m8MSS1Uw7Dew7Q7dZRSuaiYaJNEdDyR8bEBL&#43;Rm0Wns=" crossorigin="anonymous" media="screen" />
 
 
 
@@ -140,7 +140,7 @@ E - Packing Under Range Regulations 見出しへのリンク 解説AC．">
   
     
     
-    <link rel="stylesheet" href="https://t45k.github.io/css/coder-dark.min.ad48f476275974885bdc03d5251e3cdbe1678c54a63ff772376b0ed2adc468dd.css" integrity="sha256-rUj0didZdIhb3APVJR482&#43;FnjFSmP/dyN2sO0q3EaN0=" crossorigin="anonymous" media="screen" />
+    <link rel="stylesheet" href="https://t45k.github.io/css/coder-dark.min.18009bfd4d743e18b114540e52f4779776386464bc365c00d3717af96f8936b2.css" integrity="sha256-GACb/U10PhixFFQOUvR3l3Y4ZGS8NlwA03F6&#43;W&#43;JNrI=" crossorigin="anonymous" media="screen" />
   
 
 
@@ -205,21 +205,38 @@ E - Packing Under Range Regulations 見出しへのリンク 解説AC．">
       </label>
       <ul class="navigation-list">
         
+        
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/about">about</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/about">
+                about
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/blog_index">blog</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/blog_index">
+                blog
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/kyopuro_index">kyopuro</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/kyopuro_index">
+                kyopuro
+	            </a>
             </li>
           
+            
             <li class="navigation-item">
-              <a class="navigation-link " href="https://t45k.github.io/product">product</a>
+            
+              <a class="navigation-link " href="https://t45k.github.io/product">
+                product
+	            </a>
             </li>
           
         
@@ -287,10 +304,10 @@ i(&gt;=2)番目のすぬけ君が初めて宝石をもらうのは
 </h2>
 <p>D問題にしては難しかった問題．</p>
 <p>まず，以下のことが言える．</p>
-<div class="highlight"><pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>連結でない頂点u,vに対して辺(u,v)を考える時，
-</span></span><span style="display:flex;"><span>その辺を最短パスに含む頂点の組の個数は
-</span></span><span style="display:flex;"><span>(uの連結成分の個数)*(vの連結成分の個数)
-</span></span></code></pre></div><p>以上から，u，v連結でなく，辺(u,v)が「uの連結成分中の辺」「vの連結成分中の辺」の重みよりも大きい（つまり，辺(u,v)が重みの最大値）場合，
+<pre tabindex="0"><code>連結でない頂点u,vに対して辺(u,v)を考える時，
+その辺を最短パスに含む頂点の組の個数は
+(uの連結成分の個数)*(vの連結成分の個数)
+</code></pre><p>以上から，u，v連結でなく，辺(u,v)が「uの連結成分中の辺」「vの連結成分中の辺」の重みよりも大きい（つまり，辺(u,v)が重みの最大値）場合，
 辺(u,v)を繋ぐことで重みの最大値の合計値は
 <code>(辺(u,v)の重み)*(uの連結成分の個数)*(vの連結成分の個数)</code>だけ増える．</p>
 <p>よって，重みの小さい辺から順番に連結していくことで，答えを求めることができる．
